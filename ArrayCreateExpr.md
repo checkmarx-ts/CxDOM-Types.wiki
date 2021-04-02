@@ -1,11 +1,11 @@
-### Meaning:
+### Meaning
 Array create expression.
 
-### Sample Code:
+### Sample Code
 
 Code snippet in Java: `new int[10]`
 
 
-### DOM structure:
+### DOM structure
 
 ![ArrayCreateExpr](https://github.com/checkmarx-ts/CxDOM-Types/blob/main/Java/ArrayCreateExpr.png)
