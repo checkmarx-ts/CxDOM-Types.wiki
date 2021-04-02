@@ -1,14 +1,6 @@
 ### Meaning:
 Array (List) initializer
 
-### Used in the following programming languages:
-* CPP
-* Java
-* JavaScript
-* Objc
-* Python
-* Ruby
-
 ### Sample code
 
 Code snippet in Java:
