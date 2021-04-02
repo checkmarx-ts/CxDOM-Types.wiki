@@ -1,4 +1,7 @@
-Here is the definition of AssignOperator:
+### Meaning
+Assignment operator such as '=', '+=', '-=', '*=', '/=', '%=', '&=', '|=', '^=', '<<=', '>>='
+
+### definition 
 
 ```
 public enum AssignOperator
@@ -22,7 +25,7 @@ public enum AssignOperator
 }
 ```
 
-Here is a snippet code from CxQL query Dynamic_SQL_Queries:
+### Here is a snippet code from CxQL query Dynamic_SQL_Queries:
 ```
 // Find the '+=' operators
 
