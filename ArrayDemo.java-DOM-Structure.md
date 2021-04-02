@@ -19,3 +19,8 @@ class ArrayDemo {
     }
 }
 ```
+
+## DOM Structure
+
+![ArrayDemo.png](https://github.com/checkmarx-ts/CxDOM-Types/blob/main/Java/ArrayDemo.png)
+
