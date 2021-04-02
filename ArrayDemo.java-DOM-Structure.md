@@ -67,6 +67,30 @@ class ArrayDemo {
 
 ### line 5
 
+`anArray[0] = 100;`
+
+* ExprStmt | **ExprStmt**
+* AssignExpr | **AssignExpr**
+* anArray | **IndexerRef**
+* anArray | **UnknownReference**
+* 0 | **IntegerLiteral**
+* 100 | **IntegerLiteral**
+
+### line 6
+
+`System.out.println("Element at index 0: " + anArray[0]);`
+
+* ExprStmt | **ExprStmt**
+* println | **MethodInvokeExpr**
+* println | **MethodRef**
+* out | **MemberAccess**
+* System | **UnknownReference**
+* Param | **Param**
+* BinaryExpr | **BinaryExpr**
+* "Element at index 0: " | **StringLiteral**
+* anArray | **IndexerRef**
+* anArray | **UnknownReference**
+* 0 | **IntegerLiteral	**
 
 ## DOM Structure
 
