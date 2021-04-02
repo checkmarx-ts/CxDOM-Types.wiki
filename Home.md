@@ -33,4 +33,4 @@ We will use sample code and pictures to show you what each DOM type means.
 
 For each DOM node in the picture, we have the sign "|" in middle, on the left, it is the source code element, on the right, it is the DOM Type of the source code element.
 
-![DOM Node](https://github.com/checkmarx-ts/CxDOM-Types/blob/main/JavaSampleCodeAndItsCxDOMStructure/DomNode.PNG)
+![DOM Node](https://github.com/checkmarx-ts/CxDOM-Types/blob/main/Java/DomNode.PNG)
