@@ -20,6 +20,23 @@ class ArrayDemo {
 }
 ```
 
+## DOM Types line by line
+
+### line 1
+
+`class ArrayDemo {`
+
+* ArrayDemo | **ClassDecl**
+
+### line 2
+
+### line 3
+
+### line 4
+
+### line 5
+
+
 ## DOM Structure
 
 ![ArrayDemo.png](https://github.com/checkmarx-ts/CxDOM-Types/blob/main/Java/ArrayDemo.png)
