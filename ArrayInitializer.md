@@ -1,4 +1,4 @@
-### Meaning:
+### Meaning
 Array (List) initializer
 
 ### Sample code
@@ -15,7 +15,7 @@ Here is an example of Java array declaration with array initializer.
 
 The array initializer's CxQL DOM type is **ArrayInitializer**.
 
-### DOM Structure:
+### DOM Structure
 
 ![ArrayInitializer](https://github.com/checkmarx-ts/CxDOM-Types/blob/main/Java/ArrayInitializer.png)
 
