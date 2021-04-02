@@ -44,7 +44,26 @@ class ArrayDemo {
 
 ### line 3
 
+`int[] anArray;`
+
+* VariableDeclStmt | **VariableDeclStmt**
+* int | **TypeRef**
+* [] **RankSpecifier**
+* anArray | **Declarator**
+* null | **NullLiteral**
+
 ### line 4
+
+`anArray = new int[10];`
+
+* ExprStmt | **ExprStmt**
+* AssignExpr | **AssignExpr**
+* anArray | **UnknownReference**
+* ArrayCreateExpr | **ArrayCreateExpr**
+* 10 | **IntegerLiteral**
+* ArrayInitializer | **ArrayInitializer**
+* int | **TypeRef**
+* [] | **RankSpecifier**
 
 ### line 5
 
