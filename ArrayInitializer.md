@@ -1,3 +1,15 @@
+# Meaning:
+Array (List) initializer
+
+# Used in the following programming languages:
+* CPP
+* Java
+* JavaScript
+* Objc
+* Python
+* Ruby
+
+# Sample code
 Here is an example of Java array declaration with array initializer.
 
 `int[] intArray = new int[]{13, 14, 15};`
