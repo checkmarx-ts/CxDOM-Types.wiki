@@ -30,6 +30,18 @@ class ArrayDemo {
 
 ### line 2
 
+`public static void main(String[] args) {`
+
+* Type References | **TypeRefCollection**
+* Members | **MemberDeclCollection**
+* main | **MethodDecl**
+* void | **TypeRef**
+* Parameter Declarations | **ParamDeclCollection**
+* args | **ParamDecl**
+* String | **TypeRef**
+* [] | **RankSpecifier**
+* Statements | **StatementCollection**
+
 ### line 3
 
 ### line 4
