@@ -3,7 +3,6 @@ Assignment expression
 
 In a statement, if the left side of an assignment is a reference of a variable, CxSAST will parse this statement as an assignment expression.
 
-For assignment expression, its CxQL DOM type is **AssignExpr**.
 ### Sample Code:
 Code snippet in Java:
 ```
