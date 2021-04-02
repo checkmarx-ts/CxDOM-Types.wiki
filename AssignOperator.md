@@ -1,5 +1,5 @@
 ### Meaning
-Assignment operator such as '=', '+=', '-=', '*=', '/=', '%=', '&=', '|=', '^=', '<<=', '>>='
+Assignment operators such as '=', '+=', '-=', '*=', '/=', '%=', '&=', '|=', '^=', '<<=', '>>='
 
 ### definition 
 
