@@ -11,7 +11,7 @@ We will use sample code and pictures to show you what each DOM type means.
 # How to draw the DOM Tree for a snippet of sample code:
 1. Scan the sample code in CxAudit
 1. Run CxQL query `result = All;` to get to know all the source code element parsed, and all their DOM types.
-1. Use queries to find out the parent-child relation between each DOM node.
+1. Use atomic queries to find out the parent-child relation between each DOM node.
 1. Draw the diagram using an online tool "draw.io". 
 
 
@@ -20,7 +20,7 @@ We will use sample code and pictures to show you what each DOM type means.
 * CxAudit
 * https://app.diagrams.net/
 
-# Queries:
+# Atomic Queries used:
 
 * FindByFathers
 * GetFathers
