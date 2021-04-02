@@ -11,7 +11,7 @@ Array create expression.
 * Scala
 * VbNet
 
-### Example:
+### Sample Code:
 
 Code snippet in Java: `new int[10]`
 
