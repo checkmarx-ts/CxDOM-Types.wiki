@@ -6,6 +6,6 @@ Array create expression.
 Code snippet in Java: `new int[10]`
 
 
-### DOM structure of the code snippet:
+### DOM structure:
 
 ![ArrayCreateExpr](https://github.com/checkmarx-ts/CxDOM-Types/blob/main/Java/ArrayCreateExpr.png)
