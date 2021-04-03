@@ -65,5 +65,8 @@ public class SwitchDemo {
 for code snippet
 ```java
  switch (month) {
+ case 1:
+    monthString = "January";
+    break;
  }
 ```
