@@ -9,7 +9,7 @@ Code snippet in Java:
 
 File Animal.java
 
-```
+```java
 package Java.BaseRef;
 
 public class Animal {
@@ -23,7 +23,7 @@ public class Animal {
 
 File Lion.java
 
-```
+```java
 package Java.BaseRef;
 
 public class Lion extends Animal {
