@@ -60,6 +60,7 @@ case 1:
 ### public attribute
 IsDefault, boolean value
 
+sample CxQL query
 ```Csharp
 CxList deadDefault = All.NewCxList();
 
