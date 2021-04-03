@@ -2,7 +2,7 @@
 
 Associative array exprssion.
 
-Currently used for JavaSCript object literals.
+Currently used for JavaScript object literals.
 
 ### Sample Code
 
