@@ -1,6 +1,8 @@
 ### Meaning
 case in the swich **case** syntax.
 
+See case in [SwitchStmt](https://github.com/checkmarx-ts/CxDOM-Types/wiki/SwitchStmt)
+
 ### Sample Code
 Code snippet in Java.
 
