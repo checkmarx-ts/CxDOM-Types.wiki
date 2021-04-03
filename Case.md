@@ -56,6 +56,8 @@ case 1:
     break;
 ```
 
+![Case.png](https://github.com/checkmarx-ts/CxDOM-Types/blob/main/Java/Case.PNG)
+
 
 ### public attribute
 IsDefault, boolean value
