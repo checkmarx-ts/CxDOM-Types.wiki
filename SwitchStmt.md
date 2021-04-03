@@ -73,4 +73,4 @@ for code snippet
 
 ![SwitchStmt.PNG](https://github.com/checkmarx-ts/CxDOM-Types/blob/main/Java/SwitchStmt.PNG)
 
-Other case will be the siblings of case 1. In DOM Structure, all cases are in the same level.
+Other cases will be the siblings of case 1. In DOM Structure, all cases are in the same level.
