@@ -70,3 +70,5 @@ for code snippet
     break;
  }
 ```
+
+![SwitchStmt.PNG](https://github.com/checkmarx-ts/CxDOM-Types/blob/main/Java/SwitchStmt.PNG)
