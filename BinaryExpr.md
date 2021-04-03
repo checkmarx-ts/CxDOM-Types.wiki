@@ -10,4 +10,7 @@ Code Snippet in Java
 int c = 3 + 4;
 ```
 
+
 ### DOM Structure
+
+![BinaryExpr.PNG](https://github.com/checkmarx-ts/CxDOM-Types/blob/main/Java/BinaryExpr.PNG)
