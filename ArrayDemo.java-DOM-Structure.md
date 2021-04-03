@@ -1,7 +1,7 @@
 ## Sample Code
 Java file: [ArrayDemo.java](https://github.com/checkmarx-ts/CxDOM-Types/blob/main/Java/ArrayDemo.java)
 
-```
+```java
 class ArrayDemo {
 
     public static void main(String[] args) {
