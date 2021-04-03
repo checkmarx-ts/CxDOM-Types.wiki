@@ -56,3 +56,26 @@ case 1:
     break;
 ```
 
+
+### public attribute
+IsDefault, boolean value
+
+```Csharp
+CxList deadDefault = All.NewCxList();
+
+foreach(CxList oneCase in relevantCase)
+
+{
+
+	Case c = oneCase.TryGetCSharpGraph<Case>();
+
+	if(c.IsDefault)
+
+	{
+
+		deadDefault.Add(c.NodeId, c);
+
+	}
+
+}
+```
