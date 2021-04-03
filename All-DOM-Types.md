@@ -27,7 +27,7 @@ They maybe used in future versions of CxSAST or CxAST.
 17. [BinaryOperator](https://github.com/checkmarx-ts/CxDOM-Types/wiki/BinaryOperator)
 18. [BooleanLiteral](https://github.com/checkmarx-ts/CxDOM-Types/wiki/BooleanLiteral)
 19. [BreakStmt](https://github.com/checkmarx-ts/CxDOM-Types/wiki/BreakStmt)
-20. [BuiltInType](https://github.com/checkmarx-ts/CxDOM-Types/wiki/BuiltInType)
+20. <s>BuiltInType</s>
 21. [Case](https://github.com/checkmarx-ts/CxDOM-Types/wiki/Case)
 22. [CastExpr](https://github.com/checkmarx-ts/CxDOM-Types/wiki/CastExpr)
 23. [Catch](https://github.com/checkmarx-ts/CxDOM-Types/wiki/Catch)
