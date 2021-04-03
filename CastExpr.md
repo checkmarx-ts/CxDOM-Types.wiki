@@ -18,3 +18,4 @@ public class CastExpr {
 int i = (int) d;
 ```
 
+![CastExpr.PNG](https://github.com/checkmarx-ts/CxDOM-Types/blob/main/Java/CastExpr.PNG)
