@@ -3,7 +3,7 @@ Assignment operators such as '=', '+=', '-=', '*=', '/=', '%=', '&=', '|=', '^='
 
 ### definition 
 
-```
+```csharp
 public enum AssignOperator
 {
 	Empty,
