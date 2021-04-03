@@ -7,7 +7,7 @@ In Java, it's **super** class reference.
 
 Code snippet in Java:
 
-File Animal.java
+File [Animal.java](https://github.com/checkmarx-ts/CxDOM-Types/blob/main/Java/BaseRef/Animal.java)
 
 ```java
 package Java.BaseRef;
@@ -21,7 +21,7 @@ public class Animal {
 }
 ```
 
-File Lion.java
+File [Lion.java](https://github.com/checkmarx-ts/CxDOM-Types/blob/main/Java/BaseRef/Lion.java)
 
 ```java
 package Java.BaseRef;
