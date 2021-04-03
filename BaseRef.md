@@ -35,3 +35,4 @@ public class Lion extends Animal {
 }
 ```
 
+So the DOM Type of **super** is BaseRef.
