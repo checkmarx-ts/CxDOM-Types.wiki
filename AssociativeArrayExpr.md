@@ -17,4 +17,6 @@ var stooge = {
 
 ### DOM Structure
 
+![object_literal.PNG](https://github.com/checkmarx-ts/CxDOM-Types/blob/main/JavaScript/object_literal.PNG)
+
 
