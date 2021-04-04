@@ -1,6 +1,6 @@
 ### Meaning
 
-Char literal, letters with single quote.
+Char literal, letter with single quote.
 
 ### Sample Code
 ```Csharp
