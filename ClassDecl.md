@@ -10,3 +10,5 @@ class Test {
 
 }
 ```
+
+Test is of DOM Type ClassDecl
