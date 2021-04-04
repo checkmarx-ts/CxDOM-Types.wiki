@@ -51,3 +51,4 @@ public class TryCatchFinally {
  } 
 ```
 
+![Catch.PNG](https://github.com/checkmarx-ts/CxDOM-Types/blob/main/Java/Catch.PNG)
