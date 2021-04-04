@@ -11,4 +11,4 @@ class Test {
 }
 ```
 
-Test is of DOM Type ClassDecl
+Test is of DOM Type **ClassDecl**
