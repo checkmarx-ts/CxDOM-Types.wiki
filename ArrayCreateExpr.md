@@ -1,4 +1,4 @@
-### Meaning
+### What does it mean
 Array create expression.
 
 ### Sample Code
