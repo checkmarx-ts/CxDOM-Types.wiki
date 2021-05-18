@@ -1,4 +1,4 @@
-### Meaning
+### What does it mean
 Array (List) initializer
 
 ### Sample code
