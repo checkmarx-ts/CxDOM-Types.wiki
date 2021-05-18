@@ -1,4 +1,4 @@
-### Meaning
+### What does it mean
 catch block in try-catch-finally syntax.
 
 ### Sample Code
