@@ -1,4 +1,4 @@
-### Meaning
+### What does it mean
 Assignment expression
 
 In a statement, if the left side of an assignment is a reference of a variable, CxSAST will parse this statement as an assignment expression.
