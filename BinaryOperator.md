@@ -1,4 +1,4 @@
-### Meaning
+### What does it mean
 Binary operator, such as "+", "-", "*", "/", "%".
 
 ### Definition
