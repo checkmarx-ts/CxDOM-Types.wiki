@@ -1,7 +1,21 @@
 ### What does it mean
+Comment in code, you can use atomic query FindByRegexExt to extract these CxList element.
 
+Some files (eg. build.gradle) is processed as Groovy language files. However, in a Java Project, have atomic query FindByRegexExt to extract some info.
 
 ### Sample Code
+```Java
+public class Comment {
+
+	// method comment
+	public method doSomething() {
+		
+		
+	}
+	
+}
+```
+
 
 file build.gradle
 ```Java
