@@ -1,4 +1,4 @@
-### Meaning
+### What does it mean
 Assignment operators such as '=', '+=', '-=', '*=', '/=', '%=', '&=', '|=', '^=', '<<=', '>>='
 
 ### definition 
