@@ -1,3 +1,6 @@
+More on [How POM xml is parsed in CxSAST](https://github.com/checkmarx-ts/CxDOM-Types/blob/main/Java/How_Pom_xml_is_parsed_by_CxSAST.txt)
+
+
 XML files are transpiled into Java code during the pre-processing stage.
 
 This conversion is language-agnostic: 
